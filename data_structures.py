@@ -139,6 +139,8 @@ my_set.union({5, 6}) # return a new set that is the union of my_set and {5, 6}
 my_set.intersection({3, 4, 5}) # return a new set that is the intersection of my_set and {3, 4, 5}
 my_set.difference({1, 3}) # return a new set that is the difference of my_set and {1, 3}
 
+
+
 # Shortcuts --------------------------------------------------------------
 
 list(range(10)) # a sequence of integers from 0 to 9
@@ -181,7 +183,7 @@ random_matrix = np.random.rand(3,3) # a 3x3 matrix of random numbers between 0 a
 random_array = np.random.rand(3,3,3) # a 3x3x3 array of random numbers between 0 and 1
 random_matrix[0,:] # the first row of the matrix
 random_matrix[:,0] # the first column of the matrix
-random_matrix[2,3] # the element in the second row and third column of the matrix
+random_matrix[1,2] # the element in the second row and third column of the matrix
 random_array[0,0,0] # the element in the first row, first column, and first "depth" of the array
     # for more, see numerical_data.py
 

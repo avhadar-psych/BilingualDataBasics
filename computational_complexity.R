@@ -12,6 +12,9 @@ add_up <- function(n) {
   total
 }
 
+
+
+
 start <- Sys.time() # the current time
 add_up(1e6)
 Sys.time() - start # how long did that take?

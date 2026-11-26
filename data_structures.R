@@ -236,3 +236,11 @@ age <- difftime(now(), birthtime, units="days") # the difference between two dat
 age <- as.period(age) # convert the difftime to a "period" object (from the lubridate package)
 day(age) / 365.25 # convert the period to years (approximately)
   # for more, see the lubridate cheatsheet: https://rstudio.github.io/cheatsheets/html/lubridate.html
+
+
+
+
+
+sec_num <- 1*60*60*24*365*4
+print(sec_num)
+paste0("The number of seconds in four years is ",sec_num)

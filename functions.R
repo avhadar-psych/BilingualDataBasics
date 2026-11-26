@@ -66,6 +66,8 @@ as.data.frame(matrix(1:4, nrow = 2)) # as.data.frame() automatically detects the
 # When using packages, you will sometimes see syntax like object$method() or object@method(), which are OOP methods.
 # OOP is beyond the scope of this course, but you can read more about it here: https://adv-r.hadley.nz/oo.html
 
+
+
 # Testing ----------------------------------------------------------------
 # IT IS VERY EASY TO WRITE CODE THAT RUNS BUT DOESN'T DO WHAT YOU WANT
 ## You should always test your code to make sure it does what you want.
@@ -86,6 +88,9 @@ test_that("snake_to_title works when input is not snake_case", {
   expect_equal(snake_to_title("myVariable"), "Myvariable") # camelCase
 })
 
+
+
+
 # Debugging --------------------------------------------------------------
 # what do you do when your code doesn't do what you expect?
 
@@ -96,3 +101,21 @@ test_that("snake_to_title works when input is not snake_case", {
 # you can also use the browser() function to set a breakpoint in your code
 # When the code reaches that line, it will pause.
 # for individual functions, you can use debugonce(function_name) to trigger the debugger the next time that function is called
+
+
+
+browser()
+
+
+y_to_s <- function(num_y) {
+  # Convert years to seconds
+  #
+  # Parameters:
+  #   num_y: number of years
+  #
+  # Returns:
+  #   
+  num_y <- 
+  string <- paste0(num_y)
+  string 
+}

@@ -223,3 +223,58 @@ detectCores() # how many cores does this computer have?
 
 # also, there are many packages and different versions of parallelization, 
 # many of which are specific to certain operating systems
+
+
+
+#תרגיל כיתה 
+# אם נכניס משהו שהוא לא מספר, תצא הודעת שגיאה 
+
+
+years_to_seconds <- function(years) {
+  # Convert years to seconds
+  #
+  # Parameters:
+  #   num_y: number of years
+  #
+  # Returns:
+  #   
+  seconds <- years * 365 * 24 * 60 * 60
+ paste0("there are ", seconds, " seconds in ", years, " years") 
+}
+
+years_to_seconds (1)
+
+
+
+years_to_seconds <- function(years) {
+  # Convert years to seconds
+  #
+  # Parameters:
+  #   num_y: number of years
+  #
+  # Returns:
+  #   
+if(!is.numeric(years)){
+  stop(paste("years must be numeric, not ", class(years)))
+}
+  seconds <- years * 365 * 24 * 60 * 60
+ paste0("there are ", seconds, " seconds in ", years, " years") 
+}
+
+years_to_seconds ("f")
+
+
+
+
+
+invalid_poisson_data <- data.frame(x = 1:3, y = c(1, 2, -1)) # Poisson regression can't handle negative counts
+poisson_model <- tryCatch(
+  glm(y ~ x, data = invalid_poisson_data, family = poisson()), # try to run this code
+  error = \(e) { # if it fails, run this code (e is the error message)
+    message("Poisson regression failed: ", e$message) # print the error message
+    NULL
+  }
+)
+
+
+
